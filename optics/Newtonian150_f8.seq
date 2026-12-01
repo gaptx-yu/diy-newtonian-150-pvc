@@ -1,0 +1,35 @@
+! VisualWorkEdit optical design export (CODE V sequence subset)
+RDM;LEN "VWE"
+TITLE '牛頓式反射望遠鏡 150mm f/8 (PVC 8  鏡筒)'
+EPD 150
+DIM M
+WL 486.1327 587.5618 656.2725
+REF 2
+WTW 1 1 1
+XAN 0 0 0
+YAN 0 0.2 0.4
+WTF 1 1 1
+TEM 20
+SO 0 1E+10
+  SLB "OBJ"
+S 0 1080
+  SLB "鏡筒入口 (參考面)"
+  CIR 80
+S -2400 -1020 REFL
+  STO
+  SLB "主鏡 D150 f/8"
+  CON
+  K -1
+  CIR 75
+S 0 0
+  SLB "副鏡 45°"
+  ADE 45
+S 0 0 REFL
+  SLB "副鏡 短軸30"
+  CIR 21.3
+S 0 180
+  SLB "副鏡 45°"
+  ADE 45
+SI 0 0
+  SLB "IMA 焦面"
+GO
